@@ -1,0 +1,25 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "liquid-glass-auction-api",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-06-01",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	// ──────────────── D1 SQLite Database ────────────────
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "auction-db",
+			"database_id": "c9164775-64ed-46bb-a03a-86a2a71427dc",
+			"migrations_dir": "./migrations"
+		}
+	],
+	// ──────────────── R2 Object Storage ────────────────
+	"r2_buckets": [
+		{
+			"binding": "BUCKET",
+			"bucket_name": "auction-assets"
+		}
+	]
+}

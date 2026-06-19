@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+dist/
+*.js.map
+.dev.vars
+secrets.json
+worker-configuration.d.ts

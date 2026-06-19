@@ -1,0 +1,24 @@
+{
+  "name": "liquid-glass-auction-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:staging": "wrangler deploy --env staging",
+    "types": "wrangler types",
+    "migrate:local": "wrangler d1 migrations apply auction-db --local",
+    "migrate:remote": "wrangler d1 migrations apply auction-db --remote",
+    "seed:local": "wrangler d1 execute auction-db --local --file ./migrations/seed.sql",
+    "seed:remote": "wrangler d1 execute auction-db --remote --file ./migrations/seed.sql",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0",
+    "@cloudflare/workers-types": "^4.20240712.0",
+    "typescript": "^5.5.2"
+  },
+  "dependencies": {
+    "itty-router": "^5.0.18"
+  }
+}

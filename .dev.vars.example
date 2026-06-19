@@ -1,0 +1,7 @@
+# Local development secrets — DO NOT COMMIT THIS FILE
+# Copy this file to .dev.vars and fill in real values
+
+JWT_SECRET=super-secret-jwt-key-change-in-production-min-32-chars
+ADMIN_SECRET_KEY=admin-bootstrap-key-change-me
+CORS_ORIGIN=http://localhost:5173
+ENVIRONMENT=development
